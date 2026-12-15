@@ -33,7 +33,8 @@ Reglas dadas a los redactores: la respuesta del banco manda; solo datos presente
 
 ## Estado
 
-- Tema H hecho como piloto (311 elementos).
+- Tema H hecho como piloto (311 elementos): 4 agentes Haiku (unos 246.000 tokens) y 6 Sonnet (unos 402.000). Extrapolado al banco entero: unos 10-11 M.
+- Lección del piloto: varias pistas orientaban demasiado ("sí admite prórroga", "es la intermedia"). En las siguientes tandas, añadir al encargo que la pista no puede afirmar ni negar lo que se pregunta ni descartar opciones concretas. Cuatro pistas de H se corrigieron a mano en las salidas antes de unir.
 - Pendientes A, B, C, D, E, F, G: mismo procedimiento, un tema cada vez; es reanudable porque cada tema es un fichero.
 
 ## Fuera de alcance
