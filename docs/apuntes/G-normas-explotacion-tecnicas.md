@@ -40,6 +40,25 @@ Lectura rápida: una de cada cinco preguntas es de mercancías peligrosas; el RD
 - Cómo resolver los casos prácticos.
 - Chuleta final.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [2.2.1- Clases y categorías de vehículos. Masas y dimensiones máximas. Reglamentación transporte.](https://www.youtube.com/watch?v=VeeXMUj9BVU) · tuteorica.com · 47:26 · 2023 · 8.661 visualizaciones. Clase de 47 minutos sobre categorías de vehículos y masas y dimensiones máximas. Aviso: de 2023, anterior a los cambios de 2025 (44 toneladas); completar con el vídeo siguiente.
+- [44 Toneladas en el transporte por carretera en España](https://www.youtube.com/watch?v=pMNq4NxIwvc) · Transporte y Movilidad · 12:06 · 2025 · 48.429 visualizaciones. Las 44 toneladas en España: qué cambia en las masas máximas y para qué vehículos (2025).
+- [ITV en Camiones y Autobuses. ¿Cada cuánto Tiempo tengo que Pasarla?](https://www.youtube.com/watch?v=fSD2sur8Wr8) · Academia del Transportista · 01:55 · 2020 · 2.858 visualizaciones. Periodicidad de la ITV en camiones y autobuses, en 2 minutos. Aviso: de 2020; es lo único específico encontrado.
+- [01.01 ADR BÁSICO - FORMACIÓN TPdA](https://www.youtube.com/watch?v=d1XvoPRjOkg) · TU PROFE DE AUTOESCUELA · 15:09 · 2025 · 5.990 visualizaciones. Primer vídeo de la lista de ADR básico (35 vídeos, 2025): formación exigida y estructura del ADR; seguir la lista para clases, etiquetas, paneles y documentación.
+- [Etiquetas de mercancías peligrosas ADR](https://www.youtube.com/watch?v=3YgFdAOl4jM) · Academia del Transportista · 05:22 · 2017 · 397.595 visualizaciones. Etiquetas de peligro del ADR por clases, casi 400.000 visualizaciones. Aviso: de 2017; el ADR se revisa cada dos años, aunque las etiquetas básicas se mantienen.
+- [3.7.3.2- Transporte de materias perecederas. Acuerdo ATP](https://www.youtube.com/watch?v=2HCmzNYFBuE) · tuteorica.com · 13:30 · 2023 · 3.470 visualizaciones. Acuerdo ATP: clases de vehículos (isotermo, refrigerante, frigorífico, calorífico), marcas y certificado.
+- [3.7.3.1- Transporte de animales vivos por carretera. CAP inicial de mercancías](https://www.youtube.com/watch?v=Kvu6lqzzH7A) · tuteorica.com · 20:23 · 2023 · 3.527 visualizaciones. Transporte de animales vivos por carretera: normativa de bienestar animal, autorizaciones y documentación (clase de 20 minutos).
+- [Transporte: Intermodal / Multimodal](https://www.youtube.com/watch?v=1ksfDKIgIBU) · Brain Logistic · 07:41 · 2022 · 38.386 visualizaciones. Transporte intermodal y multimodal: diferencias, unidades de carga y ventajas.
+- [1.1.1- La cadena cinemática: el motor. Curso CAP. Objetivo 1. #cap #capmercancias #capviajeros](https://www.youtube.com/watch?v=7nPZf2pXz1Y) · tuteorica.com · 21:20 · 2023 · 85.735 visualizaciones. El motor del vehículo pesado (cadena cinemática), clase de 21 minutos muy vista.
+- [1.1.3- La transmisión del vehículo. Curso CAP . Objetivo 1 #cap #mercancias #viajeros #capinicial](https://www.youtube.com/watch?v=6Qq_3vo50pQ) · tuteorica.com · 41:22 · 2023 · 24.976 visualizaciones. La transmisión: embrague, caja de cambios, grupo y diferencial.
+- [1.2.2- Sistema de frenos. Sistemas de seguridad. Curso CAP . Objetivo 1 #cap](https://www.youtube.com/watch?v=gAnYZlhcvDo) · tuteorica.com · 55:32 · 2023 · 12.112 visualizaciones. Sistema de frenos, ralentizadores y sistemas de seguridad.
+- [1.3.2- Optimización del consumo de combustible. Certificado de aptitud profesional o CAP](https://www.youtube.com/watch?v=iZlk-RliAAY) · tuteorica.com · 46:18 · 2023 · 8.098 visualizaciones. Optimización del consumo y conducción eficiente: par, potencia, zona verde e inercias.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. Masas y dimensiones máximas
 
 ### La idea

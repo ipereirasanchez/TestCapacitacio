@@ -45,6 +45,23 @@ Lectura práctica: LOTT y ROTT suman el 40 % de las preguntas y 35 de los 44 cas
 - Cómo resolver los casos prácticos.
 - Chuleta final.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [Requisitos acceso a la profesión de transportista / Curso online Competencia de Transporte](https://www.youtube.com/watch?v=Q8ofN2mkpv4) · Tu curso de transporte · 1:00:08 · 2021 · 5.216 visualizaciones. Clase de una hora del curso de competencia profesional sobre requisitos de acceso a la profesión (establecimiento, honorabilidad, capacidad financiera, competencia). Aviso: de 2021, anterior a los cambios normativos de 2022; la descripción promociona su curso de pago, pero la clase es completa.
+- [2.1- CAP. El entorno social del transporte por carretera. La LOTT y el ROTT. . Objetivo 1 #cap](https://www.youtube.com/watch?v=mnu92DiHc-0) · tuteorica.com · 38:16 · 2023 · 8.330 visualizaciones. Clase de 38 minutos sobre LOTT y ROTT: clasificación de los transportes, autorizaciones y órganos.
+- [TRANSPORTE MERCANCIAS | Requisitos necesarios para la autorización de transporte público](https://www.youtube.com/watch?v=-tQa_T9yaHM) · Academia del Transportista · 03:08 · 2022 · 9.422 visualizaciones. Requisitos para obtener la autorización de transporte público de mercancías, en 3 minutos (2022).
+- [HONORABILIDAD para ser TRANSPORTISTA](https://www.youtube.com/watch?v=r31-K1uexTs) · Transporte y Movilidad · 09:14 · 2025 · 3.910 visualizaciones. El requisito de honorabilidad: qué infracciones la hacen perder y procedimiento (2025).
+- [El CAP -Transporte INTERNACIONAL- ADUANAS, TIR, AUTORIZACIONES... Todo en UN VIDEO -CAProfesional-](https://www.youtube.com/watch?v=HmpSthm1_CY) · CAProfesional -Formación y conducción- · 1:15:06 · 2024 · 33.589 visualizaciones. Transporte internacional en 1 h 15 min: licencia comunitaria, autorizaciones bilaterales y CEMT, aduanas y TIR. La clase más completa del bloque.
+- [PAQUETE MOVILIDAD NOVEDADES 2022 | 6 claves principales del cabotaje | AT](https://www.youtube.com/watch?v=oRK6VKD6LHI) · Academia del Transportista · 06:20 · 2022 · 9.543 visualizaciones. Las seis claves del cabotaje tras el Paquete de Movilidad; de 2022.
+- [Autorizaciones MULTILATERALES de Transporte de Mercancías](https://www.youtube.com/watch?v=TJpdqajnhyU) · laprofedelcap · 04:00 · 2025 · 1.025 visualizaciones. Autorizaciones multilaterales CEMT explicadas en 4 minutos.
+- [GUIA CONVENIO TIR](https://www.youtube.com/watch?v=S9LcZMS3qQI) · TCO Formación para el Transporte · 16:38 · 2026 · 368 visualizaciones. Guía del Convenio TIR: cuaderno, garantías y funcionamiento. Pocas visualizaciones, pero reciente y específico.
+- [NO CONDUZCAS UN CAMIÓN O AUTOBÚS SIN VER ESTE VIDEO - SANCIONES AL TRANSPORTE- CAProfesional](https://www.youtube.com/watch?v=EsRkXFGlu5k) · CAProfesional -Formación y conducción- · 44:24 · 2025 · 4.499 visualizaciones. Régimen sancionador del transporte: infracciones leves, graves y muy graves y cuantías (2025).
+- [Transitario o Freight Forwarder y sus funciones](https://www.youtube.com/watch?v=y95PhaN2sfs) · Andier Aduanas · 05:41 · 2024 · 1.926 visualizaciones. Qué es y qué hace un transitario; lo más cercano encontrado a la figura del operador de transporte.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. Clases de transporte y cuándo hace falta autorización
 
 ### La idea

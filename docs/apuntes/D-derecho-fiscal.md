@@ -38,6 +38,22 @@ Dos avisos antes de empezar:
 
 Hilo de ejemplos: **Marta Ribera** es transportista autónoma con dos camiones (Transportes Ribera). Cuando el negocio crece, lo pasa a una sociedad, **Ribera Logística, S.L.** Con Marta veremos el IRPF y los módulos; con la sociedad, el Impuesto sobre Sociedades; con ambas, el IVA.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [¿Qué es el IVA y cómo funciona? | Economía de la empresa 133#](https://www.youtube.com/watch?v=4ZXc4cmOlNM) · Economia Desde Casa · 09:07 · 2021 · 133.488 visualizaciones. IVA desde cero: repercutido, soportado, tipos y liquidación. Aviso: de 2021; la mecánica no cambia, pero revisar tipos vigentes.
+- [Liquidación del IVA en Régimen General y modelo 303](https://www.youtube.com/watch?v=gxwK5OOZ6k0) · MARGARITA GARCIA HERNANDEZ · 25:53 · 2021 · 13.838 visualizaciones. Liquidación del IVA en régimen general con operaciones intracomunitarias, importaciones y exportaciones y modelo 303; lo más parecido a un supuesto de examen. Aviso: de 2021.
+- ["Régimen simplificado en el IVA: Módulos"](https://www.youtube.com/watch?v=Qqaopue8yB4) · EMAP- Profesora Administración de Empresas · 10:52 · 2020 · 35.646 visualizaciones. Régimen simplificado del IVA (módulos) explicado por una profesora de administración. Aviso: de 2020; límites y módulos se actualizan cada año.
+- [IMPUESTO sobre SOCIEDADES (Modelo 200) | ¿Qué es y cómo calcularlo?](https://www.youtube.com/watch?v=iD1bByHHcMk) · TeamSystem España · 10:25 · 2024 · 20.086 visualizaciones. Impuesto sobre Sociedades: base imponible, tipos y modelo 200, con ejemplo (2024).
+- [IRPF en 7 Minutos EXPLICACION SENCILLA | Economía de la Empresa 131#](https://www.youtube.com/watch?v=pyz2QbN2RTM) · Economia Desde Casa · 06:59 · 2021 · 148.814 visualizaciones. IRPF en 7 minutos: rendimientos, bases, tramos y cuota. Aviso: de 2021; los tramos y cuantías pueden estar desfasados.
+- [Módulos o Estimación Directa en 2024 ¿Qué es mejor? ¿Cuál elegir? Diferencias para Autónomos](https://www.youtube.com/watch?v=NhrsqSYKyTA) · Guillermo Maravé · 07:45 · 2024 · 11.071 visualizaciones. Módulos frente a estimación directa para autónomos: cómo se calcula el rendimiento en cada uno y límites (2024).
+- [Estimación objetiva (módulos) en autónomos: cómo funciona el IRPF y claves que debes conocer.](https://www.youtube.com/watch?v=keJ67AL-dNc) · Luis Leiva Castillo · 10:31 · 2026 · 1.285 visualizaciones. Estimación objetiva del IRPF explicada paso a paso por un asesor (2026); la más actual sobre módulos.
+- [Todo sobre el IMPUESTO de ACTIVIDADES ECONOMICAS | Economía de la Empresa 132#](https://www.youtube.com/watch?v=xTUpsT0DHnc) · Economia Desde Casa · 05:07 · 2021 · 26.962 visualizaciones. Impuesto sobre Actividades Económicas: quién lo paga, exenciones y cuotas. Aviso: de 2021.
+- [El impuesto sobre vehículos de tracción mecánica, características y cálculo IVTM](https://www.youtube.com/watch?v=s1ons1kwIqY) · JusticiaDigital@Learning · 04:19 · 2024 · 3.516 visualizaciones. IVTM: hecho imponible, sujeto pasivo, cuotas y bonificaciones; corto y de pocas valoraciones, pero es lo único didáctico encontrado.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. IVA: funcionamiento general
 
 ### La idea

@@ -52,6 +52,25 @@ Lectura rápida: **Balance + costes/amortización** son casi la mitad de las pre
 - Cómo resolver los casos prácticos.
 - Chuleta final.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [Cómo entender la Contabilidad | Aprende a hacer asientos Contables](https://www.youtube.com/watch?v=rx6A_NBa-LM) · Pablo Martín · 52:08 · 2024 · 288.901 visualizaciones. Contabilidad desde cero en 52 minutos: cuentas, partida doble, libro diario y asientos con ejemplos (PGC español). El mejor punto de partida del bloque.
+- [Cómo hacer ASIENTOS CONTABLES | Curso Contabilidad Básica #1](https://www.youtube.com/watch?v=R89YP8VyM7s) · Pablo Martín · 24:25 · 2021 · 402.619 visualizaciones. Primer vídeo de un curso de contabilidad básica muy bien valorado: cómo hacer asientos contables.
+- [El balance de situación: explicación paso a paso](https://www.youtube.com/watch?v=RWAlc5OILUE) · ECONOSUBLIME · 21:58 · 2020 · 97.889 visualizaciones. Balance de situación paso a paso: masas patrimoniales, activo, patrimonio neto y pasivo.
+- [Cuenta de pérdidas y ganancias (PyG) paso a paso](https://www.youtube.com/watch?v=kvH4Y8hmQjs) · ECONOSUBLIME · 09:48 · 2021 · 490.481 visualizaciones. Cuenta de pérdidas y ganancias paso a paso: resultado de explotación, financiero y del ejercicio.
+- [Amortización del inmovilizado material | Práctica | Curso Contabilidad Básica #5](https://www.youtube.com/watch?v=r-EQ-t1ruFY) · Pablo Martín · 15:25 · 2020 · 66.760 visualizaciones. Amortización del inmovilizado material con ejercicio práctico (cuota lineal y asiento).
+- [Cómo calcular los ratios financieros y el fondo de maniobra](https://www.youtube.com/watch?v=vlEvMOfp5vY) · ECONOSUBLIME · 09:48 · 2020 · 230.359 visualizaciones. Fondo de maniobra y ratios financieros (liquidez, solvencia, endeudamiento) con cálculo.
+- [Cálculo costes fijos, variables y totales](https://www.youtube.com/watch?v=yxdJHUBwUzw) · ECONOSUBLIME · 08:00 · 2020 · 365.899 visualizaciones. Costes fijos, variables y totales con ejercicio; base de la contabilidad de costes del examen.
+- [Cálculo del punto muerto o punto de equilibrio](https://www.youtube.com/watch?v=TwgbEkyf9yQ) · ECONOSUBLIME · 07:57 · 2020 · 447.876 visualizaciones. Umbral de rentabilidad o punto muerto: fórmula y cálculo con ejemplo.
+- [Workshop #6 | Aprende a calcular el coste por km de tus rutas.](https://www.youtube.com/watch?v=M0qtsEFpcTg) · Movertis - Tu flota en un clic · 27:25 · 2022 · 2.080 visualizaciones. Cómo calcular el coste por kilómetro de una ruta de camión (costes fijos y variables de una empresa de transporte). Aviso: seminario web grabado por una empresa de software de flotas, con algo de promoción de su plantilla; es de 2022 y los importes están desfasados.
+- [LEASING: ¿Qué es? Aprende TODO lo que necesitas sobre el LEASING.](https://www.youtube.com/watch?v=P8qXCuWBkiI) · Derecho Virtual · 07:00 · 2023 · 49.814 visualizaciones. Leasing: qué es, partes, opción de compra y diferencias con otras figuras.
+- [¿Qué es el Renting? ¿Qué diferencia hay entre Leasing y Renting?](https://www.youtube.com/watch?v=hZb38ysVzqY) · Finanzas Fáciles para Emprendedores · 06:50 · 2019 · 31.652 visualizaciones. Renting y su diferencia con el leasing. Aviso: de 2019.
+- [¿Qué es el Factoring? - Elementos, Tipos, Ventajas y Desventajas](https://www.youtube.com/watch?v=9kzcqrgTLic) · Conduce Tu Empresa · 07:41 · 2020 · 75.925 visualizaciones. Factoring: elementos, tipos (con y sin recurso), ventajas e inconvenientes. Canal latinoamericano; el concepto es el mismo.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. El Balance: Activo, Pasivo y Patrimonio Neto
 
 ### La idea

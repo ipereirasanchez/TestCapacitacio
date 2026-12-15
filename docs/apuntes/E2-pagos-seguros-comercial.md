@@ -45,6 +45,24 @@ Lectura rápida: un tercio del test y casi todos los casos son **letra, cheque y
 - Cómo resolver los casos prácticos.
 - Chuleta final.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [Cheques, pagarés y letras de cambio.](https://www.youtube.com/watch?v=WLY9rMOnUw8) · STOP Formación · 10:12 · 2023 · 7.744 visualizaciones. Cheque, pagaré y letra de cambio comparados en 10 minutos.
+- [LETRA de CAMBIO: ¿Qué es? Descúbrelo con ESTOS EJEMPLOS en 10 MINUTOS](https://www.youtube.com/watch?v=dJvnL7-Wu0w) · Derecho Virtual · 10:19 · 2024 · 24.317 visualizaciones. Letra de cambio en detalle: librador, librado, aceptación, endoso, aval y protesto.
+- [Tema 2: El contrato de seguro](https://www.youtube.com/watch?v=2L8vd0sGziI) · UNED Cursos MOOC · 06:11 · 2018 · 36.571 visualizaciones. El contrato de seguro (curso MOOC de la UNED): elementos, póliza, prima y partes. Aviso: de 2018, pero la Ley de Contrato de Seguro no ha cambiado en lo esencial.
+- [Seguro de Transporte de Mercancías: riesgos, coberturas y errores](https://www.youtube.com/watch?v=vPDecIxChDo) · Andier Aduanas · 09:20 · 2024 · 3.920 visualizaciones. Seguro de transporte de mercancías: riesgos, coberturas y errores habituales.
+- [Datos obligatorios en una factura | Requisitos legales y opcionales](https://www.youtube.com/watch?v=Xji1EdpDimQ) · TeamSystem España · 07:37 · 2023 · 7.263 visualizaciones. Contenido obligatorio de una factura y requisitos legales. Aviso: de 2023, anterior a la implantación de la factura electrónica obligatoria.
+- [LEASING: ¿Qué es? Aprende TODO lo que necesitas sobre el LEASING.](https://www.youtube.com/watch?v=P8qXCuWBkiI) · Derecho Virtual · 07:00 · 2023 · 49.814 visualizaciones. Leasing: qué es, partes, opción de compra y diferencias con otras figuras.
+- [¿Qué es el Renting? ¿Qué diferencia hay entre Leasing y Renting?](https://www.youtube.com/watch?v=hZb38ysVzqY) · Finanzas Fáciles para Emprendedores · 06:50 · 2019 · 31.652 visualizaciones. Renting y su diferencia con el leasing. Aviso: de 2019.
+- [¿Qué es el Factoring? - Elementos, Tipos, Ventajas y Desventajas](https://www.youtube.com/watch?v=9kzcqrgTLic) · Conduce Tu Empresa · 07:41 · 2020 · 75.925 visualizaciones. Factoring: elementos, tipos (con y sin recurso), ventajas e inconvenientes. Canal latinoamericano; el concepto es el mismo.
+- [Incoterms 2020: La mejor guía completa, clara y sencilla](https://www.youtube.com/watch?v=TB9eFlreQ3E) · Andier Aduanas · 30:02 · 2024 · 6.541 visualizaciones. Incoterms 2020 completos en 30 minutos, los once términos con reparto de costes y riesgos; la guía más clara encontrada.
+- [¿QUÉ SON LOS INCOTERMS 2020? EXPLICACIÓN FÁCIL](https://www.youtube.com/watch?v=Jq_HzAZ_-r4) · Soluciones Logísticas y Aduaneras · 13:03 · 2020 · 334.637 visualizaciones. Incoterms 2020 en 13 minutos; el más visto, bueno como repaso rápido.
+- [Qué es el marketing mix](https://www.youtube.com/watch?v=6rMf7FcYxPw) · ECONOSUBLIME · 05:33 · 2021 · 131.391 visualizaciones. Marketing mix (producto, precio, distribución y comunicación) a nivel de bachillerato, suficiente para el examen.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. La letra de cambio
 
 ### La idea

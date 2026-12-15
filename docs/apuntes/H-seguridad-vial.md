@@ -50,6 +50,21 @@ Conclusión práctica: si dominas la estiba (bloques 5 a 8) tienes la mitad del 
 
 A lo largo de los apuntes usaremos una empresa inventada, **Transportes Llevant**, con su gerente Marta y su conductor Andreu, para poner ejemplos.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [1.4.2- Capacidad para realizar operaciones de carga y descarga. Estiba de la carga. CAP mercancías](https://www.youtube.com/watch?v=jE1nawHoQNs) · tuteorica.com · 28:31 · 2023 · 8.347 visualizaciones. Estiba de la carga: reparto de masas, centro de gravedad y operaciones de carga y descarga (28 minutos).
+- [1.6- Llevar a cabo una operación de carga respetando las consignas de seguridad. Curso CAP .](https://www.youtube.com/watch?v=AC3o2eTAriQ) · tuteorica.com · 49:29 · 2023 · 4.058 visualizaciones. Clase de 49 minutos sobre fuerzas que actúan sobre la carga, sistemas de sujeción y amarres (norma EN 12195).
+- [Jornada "Carga y estiba". RD 563/2017](https://www.youtube.com/watch?v=VkwuSKRT83s) · ISSLA · 2:19:54 · 2018 · 17.990 visualizaciones. Jornada técnica de 2 h 20 min sobre carga y estiba, el RD 563/2017 y la guía europea de sujeción de cargas, con Tráfico y expertos. Aviso: de 2018, densa; para profundizar.
+- [1.2 PERMISO POR PUNTOS (Teórica Permiso B 2025 )](https://www.youtube.com/watch?v=ech0QN3RSVU) · TOPVIAL Autoescola · 11:41 · 2025 · 12.981 visualizaciones. Permiso por puntos explicado en clase de autoescuela (2025): saldo, pérdida y recuperación.
+- [CARNET C | Cómo conseguir el carnet C para trabajar con el camión | AT](https://www.youtube.com/watch?v=FBQuZeAdh5Q) · Academia del Transportista · 04:30 · 2022 · 102.380 visualizaciones. Permiso C: requisitos, edad, pruebas y relación con el CAP. Aviso: de 2022; comprobar edades mínimas vigentes.
+- [22.3- Aplicación de primeros auxilios. Actuación en caso de accidente de tráfico](https://www.youtube.com/watch?v=j5anaWnfYr8) · tuteorica.com · 25:55 · 2023 · 1.374 visualizaciones. Actuación en caso de accidente y primeros auxilios (26 minutos).
+- [ACCIDENTE DE TRÁFICO, ¿Cómo actuar? - Primeros Auxilios #09](https://www.youtube.com/watch?v=UboP_htdgec) · Doctor Daniel González · 08:46 · 2020 · 83.584 visualizaciones. Cómo actuar en un accidente de tráfico explicado por un médico: proteger, avisar y socorrer con detalle práctico.
+- [Conducta PAS | Primeros Auxilios Básicos](https://www.youtube.com/watch?v=uVrPD1mIRnU) · Cruz Roja en Euskadi - Gurutze Gorria Euskadin · 04:29 · 2024 · 27.104 visualizaciones. Conducta PAS explicada por Cruz Roja en 4 minutos (2024).
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. Permisos de conducción (RD 818/2009)
 
 ### La idea general

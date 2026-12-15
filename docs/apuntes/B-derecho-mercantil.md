@@ -39,6 +39,23 @@ Lectura rápida: un tercio del test son sociedades de capital, casi una cuarta p
 
 Hilo de ejemplos: **Marta Vela** es transportista autónoma con tres camiones. A lo largo de los apuntes la verás crecer: primero como empresaria individual, luego como "Transportes Vela, S.L.", socia de una cooperativa de transportistas y, en el peor de los escenarios, en concurso.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [Curso Completo de DERECHO MERCANTIL | Aprende TODO lo esencial con EJEMPLOS](https://www.youtube.com/watch?v=NGzrw1_hvAY) · Derecho Virtual · 2:06:41 · 2025 · 24.388 visualizaciones. Curso de derecho mercantil de 2 horas con ejemplos: empresario, sociedades, títulos valor, concurso. Sirve de base para todo el bloque B y parte del E.
+- [TIPOS de SOCIEDADES MERCANTILES (Con Ejemplos)](https://www.youtube.com/watch?v=CfsQ574H1e4) · Derecho Virtual · 08:34 · 2023 · 52.210 visualizaciones. Panorama de los tipos de sociedades mercantiles en España con ejemplos; buen punto de partida.
+- [SOCIEDAD DE RESPONSABILIDAD LIMITADA: ¿Qué es? ¿Características? Descúbrelo con ESTOS EJEMPLOS](https://www.youtube.com/watch?v=KSuAxfn2me8) · Derecho Virtual · 14:59 · 2024 · 17.986 visualizaciones. Sociedad limitada en detalle: capital, participaciones, órganos y responsabilidad (vídeo de 2024, posterior a la rebaja del capital mínimo).
+- [SOCIEDAD ANÓNIMA: ¿Qué es? Descúbrelo con EJEMPLOS](https://www.youtube.com/watch?v=i8WnecfxF0s) · Derecho Virtual · 11:35 · 2024 · 43.303 visualizaciones. Sociedad anónima: capital mínimo, acciones, junta y administradores.
+- [El empresario individual o autónomo](https://www.youtube.com/watch?v=mH_ZUaT5wVo) · ECONOSUBLIME · 06:16 · 2020 · 105.578 visualizaciones. Empresario individual: responsabilidad ilimitada, ventajas e inconvenientes. Aviso: de 2020; los datos de cuotas de autónomos pueden estar desfasados.
+- [Emprendedor de responsabilidad limitada](https://www.youtube.com/watch?v=iAi_JXjzQ1Q) · Selier Abogados · 03:49 · 2022 · 1.690 visualizaciones. Emprendedor de responsabilidad limitada explicado por un despacho: requisitos, inscripción y qué protege. Pocas visualizaciones, pero es de lo poco específico que hay.
+- [SOCIEDAD COOPERATIVA (RESUMEN CON EJEMPLOS): Todo sobre esta en 5 pasos.](https://www.youtube.com/watch?v=8Vdq3Fb9JS4) · Derecho Virtual · 06:01 · 2024 · 15.142 visualizaciones. Sociedad cooperativa resumida en cinco pasos (socios, capital, órganos).
+- [La sociedad laboral (características, ventajas e inconvenientes)](https://www.youtube.com/watch?v=0WFDcgWiAcE) · ECONOSUBLIME · 03:47 · 2020 · 72.011 visualizaciones. Sociedad laboral en menos de 4 minutos. Aviso: de 2020; comprobar cifras con la Ley 44/2015.
+- [CONCURSO de ACREEDORES ¿Qué son? ¿Cuando ocurre? Todo Explicado con EJEMPLOS)](https://www.youtube.com/watch?v=_lYQak-erPU) · Derecho Virtual · 12:03 · 2024 · 20.835 visualizaciones. Concurso de acreedores con ejemplos (presupuestos, fases, efectos); de 2024, posterior a la reforma concursal de 2022.
+- [REGISTRO MERCANTIL: ¿En qué consiste? Resumen con Ejemplos): TODO en 7 minutos](https://www.youtube.com/watch?v=kqKjnL_Se1A) · Derecho Virtual · 06:55 · 2024 · 12.507 visualizaciones. Registro Mercantil: funciones, qué se inscribe y principios de publicidad registral.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. El empresario individual
 
 ### Quién es empresario

@@ -45,6 +45,30 @@ Lectura rápida: de los 140 casos, 110 son de tiempos de conducción y descanso 
 
 Hilo conductor: **Transportes Cierzo, S.L.**, una empresa de Zaragoza con 60 trabajadores. Marta es la gerente y Julián uno de sus conductores de tráiler.
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [TACOGRAFO: Tiempos de Conducción y Descanso](https://www.youtube.com/watch?v=kO5t4jECSCM) · Transporte y Movilidad · 29:59 · 2021 · 599.911 visualizaciones. La explicación de referencia de tiempos de conducción y descanso (casi 600.000 visualizaciones): conducción diaria, semanal y bisemanal, pausas y descansos. De marzo de 2021, ya con el Paquete de Movilidad.
+- [EL TACÓGRAFO y el Reglamento 561 (Todo lo que tienes que saber)](https://www.youtube.com/watch?v=osbf-Mj-Dxc) · TOPVIAL Autoescola · 1:25:15 · 2024 · 32.664 visualizaciones. Clase de 1 h 25 min sobre el tacógrafo y el Reglamento 561/2006 completo; la más exhaustiva y reciente (2024).
+- [Clase Aula CAProfesional -Tiempos de CONDUCCIÓN y DESCANSO-](https://www.youtube.com/watch?v=zU6KDl3gpiE) · CAProfesional -Formación y conducción- · 1:22:38 · 2026 · 3.710 visualizaciones. Clase de aula de 1 h 22 min (2026) dedicada solo a tiempos de conducción y descanso, con ejemplos; la más actual.
+- [TACÓGRAFO para PRINCIPIANTES: Aprende los tiempos de conducción SIN LIARTE](https://www.youtube.com/watch?v=kSA2DfyAxLI) · Laur Garage · 16:26 · 2026 · 70.720 visualizaciones. Explicación para principiantes, sin jerga, de pausas, conducción diaria y descansos; buena primera toma de contacto (2026).
+- [DESCANSO SEMANAL del TACÓGRAFO](https://www.youtube.com/watch?v=v4di7S1Nfz4) · Transporte y Movilidad · 09:36 · 2023 · 80.167 visualizaciones. Descanso semanal normal y reducido y su compensación; es el punto que más se falla en los casos prácticos.
+- [Paquete de Movilidad del TACOGRAFO](https://www.youtube.com/watch?v=HHRJmGWvptM) · Transporte y Movilidad · 08:01 · 2020 · 128.864 visualizaciones. Qué cambió con el Paquete de Movilidad en agosto de 2020. Publicado el día anterior a la entrada en vigor.
+- [CAMBIOS del TACOGRAFO](https://www.youtube.com/watch?v=dbx4m_YT00c) · Transporte y Movilidad · 09:17 · 2024 · 129.070 visualizaciones. Cambios de 2024-2025: justificación de 56 días y entradas adicionales obligatorias; imprescindible para no estudiar los 28 días antiguos.
+- [Funcionamiento del Tacografo Digital Inteligente](https://www.youtube.com/watch?v=33ni7H-maRQ) · Transporte y Movilidad · 53:04 · 2023 · 45.886 visualizaciones. Funcionamiento del tacógrafo inteligente de segunda generación (Reglamento 165/2014) con capítulos; 53 minutos.
+- [TACOGRAFO INTELIGENTE segunda generación: nuevas características y cómo funciona](https://www.youtube.com/watch?v=9xuFCWFI2GA) · Academia del Transportista · 06:05 · 2024 · 34.854 visualizaciones. Resumen de 6 minutos de las novedades del tacógrafo inteligente de segunda generación y sus fechas de implantación.
+- [TITULO TRANSPORTISTA TACOGRAFO | ¿Hay algún exceso de conducción diario en este caso práctico? | AT](https://www.youtube.com/watch?v=vFX0Zl3X5P8) · Academia del Transportista · 05:28 · 2022 · 6.161 visualizaciones. Caso práctico resuelto del propio examen de título de transportista sobre exceso de conducción diaria.
+- [TACOGRAFO TITULO TRANSPORTISTA | ¿Cuál fue el descanso semanal mínimo que debía hacer?](https://www.youtube.com/watch?v=61lq6ZlhWUM) · Academia del Transportista · 04:15 · 2022 · 2.641 visualizaciones. Otro caso práctico de examen resuelto: descanso semanal mínimo exigible.
+- [CONTRATOS LABORALES: ¿Qué TIPOS Hay? Con EJEMPLOS en 7 minutos .](https://www.youtube.com/watch?v=278639uAszA) · Derecho Virtual · 07:50 · 2023 · 43.739 visualizaciones. Tipos de contrato de trabajo con ejemplos, ya con la reforma laboral de 2022.
+- [Tipos de contrato (reforma laboral 2022)](https://www.youtube.com/watch?v=Zbg_z7taiJo) · ECONOSUBLIME · 13:02 · 2025 · 7.823 visualizaciones. Tipos de contrato tras la reforma laboral de 2022, con más detalle (indefinido, fijo-discontinuo, temporales, formativos).
+- [FOL ON-LINE T 5.1 LA SEGURIDAD SOCIAL.](https://www.youtube.com/watch?v=WX5e-e6AqK4) · FOL_MadMen · 1:06:07 · 2021 · 13.944 visualizaciones. Clase de FOL de una hora sobre Seguridad Social: regímenes, cotización y prestaciones. Aviso: de 2021; cuantías y periodos pueden haber cambiado.
+- [CÁLCULO DE BASES DE COTIZACIÓN](https://www.youtube.com/watch?v=1762R1w_X-4) · NI FU NI FOL · 05:04 · 2022 · 26.122 visualizaciones. Cálculo de bases de cotización paso a paso; útil para los supuestos de nóminas. Aviso: de 2022; los tipos y topes cambian cada año.
+- [AUTÓNOMO Colaborador | TRADE | Falso Autónomo ¡Lo que debes saber!](https://www.youtube.com/watch?v=QuOJWi2MDDk) · Luis García Sánchez - Asesor Fiscal y Laboral · 08:12 · 2022 · 11.270 visualizaciones. Autónomo colaborador, TRADE y falso autónomo: diferencias y requisitos del TRADE.
+- [¿Qué es el CAP? Certificado de aptitud Profesional de transportes](https://www.youtube.com/watch?v=sB3JhDlPPxo) · CAProfesional -Formación y conducción- · 06:40 · 2023 · 43.533 visualizaciones. Qué es el CAP, cualificación inicial y formación continua.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. La relación laboral y el contrato de trabajo
 
 ### Cuándo hay relación laboral

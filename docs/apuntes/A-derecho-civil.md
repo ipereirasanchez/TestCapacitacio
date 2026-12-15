@@ -37,6 +37,21 @@ Lectura rápida: casi la mitad de las preguntas y más de la mitad de los casos 
 
 Empresa de ejemplo para todo el tema: **Transportes Ribera, S.L.**, de Zaragoza, que tiene camiones propios. Su cliente habitual es **Conservas Alba, S.A.** (quien contrata y paga los portes) y suele entregar en **Almacenes Duero, S.L.**
 
+## Vídeos recomendados
+
+Vídeos gratuitos de YouTube sobre este tema (datos del 15/12/2026). Sirven de apoyo: para el examen manda lo que dicen estos apuntes y el banco.
+
+- [2.2.5.1- Contratación del transporte de mercancías por carretera Curso CAP . Objetivo 2](https://www.youtube.com/watch?v=31ic9GwzpjU) · tuteorica.com · 35:48 · 2023 · 3.850 visualizaciones. Clase de 36 minutos sobre el contrato de transporte de mercancías por carretera (Ley 15/2009): sujetos, carta de porte, obligaciones y responsabilidad. Pensada para el CAP pero es el mismo contenido.
+- [CARTA DE PORTE y DOCUMENTO DE CONTROL del TRANSPORTE](https://www.youtube.com/watch?v=XoG3Qe_KtW0) · Transporte y Movilidad · 08:03 · 2022 · 11.931 visualizaciones. Diferencia entre la carta de porte (Ley 15/2009) y el documento de control administrativo (Orden FOM/2861/2012); pregunta típica de examen. Aviso: de 2022, anterior al documento de control electrónico obligatorio.
+- [2.2.6- Transporte internacional de mercancías por carretera. Convenio CMR y TIR. CAP inicial](https://www.youtube.com/watch?v=_Lh6yKP0QeQ) · tuteorica.com · 49:41 · 2023 · 18.538 visualizaciones. Clase de 50 minutos sobre transporte internacional: Convenio CMR (carta de porte, responsabilidad, límites) y régimen TIR. La más completa encontrada sobre CMR.
+- [Convenio CMR: Límites de Indemnización en el Transporte Internacional por Carretera](https://www.youtube.com/watch?v=Rxl7pruHqwA) · Andier Aduanas · 06:59 · 2025 · 2.427 visualizaciones. Vídeo corto y concreto sobre los límites de indemnización del CMR.
+- [Cómo rellenar CMR: Carta de Porte](https://www.youtube.com/watch?v=ojwiZIH-F04) · Andier Aduanas · 10:40 · 2024 · 6.452 visualizaciones. Recorre casilla por casilla la carta de porte CMR; ayuda a fijar quién firma y qué datos lleva.
+- [JUNTAS ARBITRALES 2026 ¿Qué son? ¿Para qué sirven? EXPLICAO! #CAP #caprofesional #transportes](https://www.youtube.com/watch?v=uttg8G4cxdw) · CAProfesional -Formación y conducción- · 17:49 · 2024 · 16.372 visualizaciones. Juntas arbitrales del transporte: qué son, competencia, cuantía y procedimiento, explicado con claridad y muy buena ratio de me gusta.
+- [El contrato de transporte y sus condiciones (A02) | Título de Transportista 2026](https://www.youtube.com/watch?v=3MPP-wvjNQ4) · Transportest · 21:29 · 2026 · 42 visualizaciones. Tema A02 del temario oficial (contrato de transporte y condiciones). Aviso: canal nuevo sin visualizaciones ni valoraciones; calidad no contrastada.
+- [Reclamaciones y responsabilidad del porteador (A03) | Título de Transportista 2026](https://www.youtube.com/watch?v=LUgPh0zYTng) · Transportest · 20:41 · 2026 · 16 visualizaciones. Tema A03 del temario oficial (reclamaciones y responsabilidad del porteador, límites de indemnización). Mismo aviso: canal nuevo sin valoraciones.
+
+Lista completa, con listas de reproducción generales y subtemas sin vídeo: [Vídeos gratuitos por tema](videos.md).
+
 ## Bloque 1. Contratos generales (compraventa, arrendamiento, comisión, depósito)
 
 Son unas 82 preguntas de test y ningún caso práctico. Son preguntas de definición: se aciertan sabiendo quién es quién en cada contrato y a qué se obliga cada uno.
