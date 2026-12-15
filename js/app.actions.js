@@ -148,14 +148,31 @@
     App.render.renderHistoryTable();
   };
 
-  // Examen Rápido: 20 preguntas de todos los temas, sin cronómetro. La tarjeta abre
+  // Examen Rápido: 25 o 50 preguntas de todos los temas, sin cronómetro. La tarjeta abre
   // un selector de modo: estudio (corrección tras cada pregunta) o examen (al final).
-  const openQuickMode = () => byId("quickModeModal")?.classList.add("active");
+  // Tamaños del Examen Rápido. Solo con 50 el reparto por bloques sale exacto (ver examQuota).
+  const QUICK_MSG = {
+    25: "Con 25 la proporción entre bloques es aproximada: los bloques A, E, F y H varían en una pregunta de un test a otro.",
+    50: "Con 50 la proporción entre bloques es exacta, la misma que en el examen oficial: A 7, B 6, C 6, D 6, E 9, F 7, G 6 y H 3.",
+  };
+  const getQuickN = () => (App.utils.storage.get("quickN") === 25 ? 25 : 50);
+  const setQuickN = (n) => {
+    const value = n === 25 ? 25 : 50;
+    App.utils.storage.set("quickN", value);
+    document.querySelectorAll("[data-quick-n]").forEach((b) =>
+      b.setAttribute("aria-pressed", String(Number(b.dataset.quickN) === value)));
+    byId("quickCountMsg").textContent = QUICK_MSG[value];
+  };
+
+  const openQuickMode = () => {
+    setQuickN(getQuickN());
+    byId("quickModeModal")?.classList.add("active");
+  };
   const closeQuickMode = () => byId("quickModeModal")?.classList.remove("active");
 
   const startQuickExam = (examMode) => {
     closeQuickMode();
-    return startTest({ kind: "test", source: "all", mode: "themes", n: 20, topics: null, examMode: examMode === true, timer: false });
+    return startTest({ kind: "test", source: "all", mode: "themes", n: getQuickN(), topics: null, examMode: examMode === true, timer: false });
   };
 
   // Simulacro: la primera prueba oficial completa (200 preguntas, 2 h, corrección al final).
@@ -538,6 +555,7 @@
     goToHistory,
     startQuickExam,
     openQuickMode,
+    setQuickN,
     closeQuickMode,
     startSimulacro,
     getFallosCodes

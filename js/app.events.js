@@ -94,6 +94,9 @@
     const quickExamBtn = byId("quickExamBtn");
     if (quickExamBtn) quickExamBtn.addEventListener("click", () => App.actions.startQuickExam(true));
 
+    document.querySelectorAll("[data-quick-n]").forEach((b) =>
+      b.addEventListener("click", () => App.actions.setQuickN(Number(b.dataset.quickN))));
+
     const closeQuickModeBtn = byId("closeQuickModeBtn");
     if (closeQuickModeBtn) closeQuickModeBtn.addEventListener("click", App.actions.closeQuickMode);
 
