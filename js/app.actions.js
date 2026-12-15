@@ -57,6 +57,7 @@
     setHidden(byId("screen-question"), true);
     setHidden(byId("screen-summary"), true);
     setHidden(byId("screen-history"), true);
+    setHidden(byId("screen-apuntes"), true);
     setHidden(byId("bottomNav"), true);
     setHidden(byId("prog-wrap"), true);
     setHidden(byId("homeLink"), true); // Home link hidden on home

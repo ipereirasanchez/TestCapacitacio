@@ -8,8 +8,15 @@ const CACHE = "tc-v1";
 const PRECACHE = [
   "./", "index.html", "style.css", "manifest.json",
   "js/app.state.js", "js/app.utils.js", "js/app.dom.js", "js/app.scoring.js",
-  "js/app.render.js", "js/app.actions.js", "js/app.events.js", "js/app.init.js",
+  "js/app.markdown.js", "js/app.render.js", "js/app.actions.js", "js/app.apuntes.js",
+  "js/app.events.js", "js/app.init.js",
   "data/meta.json", "data/preguntas.json", "data/casos.json",
+  "docs/apuntes/index.json",
+  ...[
+    "00-plan-de-estudio", "A-derecho-civil", "B-derecho-mercantil", "C-derecho-laboral",
+    "D-derecho-fiscal", "E1-contabilidad-costes-finanzas", "E2-pagos-seguros-comercial",
+    "F-acceso-mercados", "G-normas-explotacion-tecnicas", "H-seguridad-vial", "videos",
+  ].map((f) => `docs/apuntes/${f}.md`),
 ];
 
 self.addEventListener("install", (event) => {

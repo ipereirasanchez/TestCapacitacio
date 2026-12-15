@@ -10,7 +10,7 @@
   };
 
   const show = (screenId) => {
-    const screens = ["screen-setup", "screen-question", "screen-feedback", "screen-summary"];
+    const screens = ["screen-setup", "screen-question", "screen-feedback", "screen-summary", "screen-apuntes"];
     screens.forEach((s) => {
       const el = byId(s);
       if (el) el.classList.add("hidden");

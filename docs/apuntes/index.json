@@ -1,0 +1,13 @@
+[
+  { "file": "00-plan-de-estudio.md", "title": "Plan de estudio y cómo usar los apuntes", "tag": "Guía" },
+  { "file": "A-derecho-civil.md", "title": "Elementos de Derecho civil", "tag": "A" },
+  { "file": "B-derecho-mercantil.md", "title": "Elementos de Derecho mercantil", "tag": "B" },
+  { "file": "C-derecho-laboral.md", "title": "Elementos de Derecho laboral", "tag": "C" },
+  { "file": "D-derecho-fiscal.md", "title": "Elementos de Derecho fiscal", "tag": "D" },
+  { "file": "E1-contabilidad-costes-finanzas.md", "title": "Contabilidad, costes y finanzas", "tag": "E1" },
+  { "file": "E2-pagos-seguros-comercial.md", "title": "Medios de pago, seguros, facturación y gestión comercial", "tag": "E2" },
+  { "file": "F-acceso-mercados.md", "title": "Acceso a los mercados", "tag": "F" },
+  { "file": "G-normas-explotacion-tecnicas.md", "title": "Normas y explotación técnicas", "tag": "G" },
+  { "file": "H-seguridad-vial.md", "title": "Seguridad vial", "tag": "H" },
+  { "file": "videos.md", "title": "Vídeos gratuitos por tema", "tag": "Vídeos" }
+]

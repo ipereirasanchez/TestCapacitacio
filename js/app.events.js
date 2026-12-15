@@ -115,6 +115,8 @@
     const historyBackBtn = byId("historyBackBtn");
     if (historyBackBtn) historyBackBtn.addEventListener("click", App.actions.initDashboard);
 
+    App.apuntes.bind();
+
     const clearHistoryBtn = byId("clearHistoryBtn");
     if (clearHistoryBtn) clearHistoryBtn.addEventListener("click", App.actions.clearHistory);
   };
