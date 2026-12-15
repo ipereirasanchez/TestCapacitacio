@@ -46,7 +46,9 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
 
   event.respondWith(
-    fetch(req)
+    // "no-cache": revalida siempre con el servidor. Sin esto el navegador puede servir de su
+    // caché HTTP una mezcla de ficheros viejos y nuevos tras una actualización.
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res && res.ok) {
           const copy = res.clone();

@@ -117,4 +117,4 @@ One Markdown file per exam topic (E is split in `E1`/`E2`), plus `00-plan-de-est
 
 ### Offline
 
-`sw.js` precaches the app shell and the three data files at install (one `put` per file, failures tolerated) and then serves same-origin GETs network-first with cache fallback (cache `tc-v1`). The precache exists because the first page load is not controlled by the worker, and the spec promises offline use after a single visit. Add any new file to `PRECACHE`. No manual versioning: online always refreshes the cache.
+`sw.js` precaches the app shell and the three data files at install (one `put` per file, failures tolerated) and then serves same-origin GETs network-first with cache fallback (cache `tc-v1`). The network fetch uses `cache: "no-cache"` so the browser HTTP cache cannot serve a stale mix of old and new files after an update (seen once: new `app.events.js` with old `app.render.js`, which broke the hint button). The precache exists because the first page load is not controlled by the worker, and the spec promises offline use after a single visit. Add any new file to `PRECACHE`. No manual versioning: online always refreshes the cache.
