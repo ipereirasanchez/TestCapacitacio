@@ -87,7 +87,7 @@
     const hint = byId("modeHint");
     if (hint) hint.textContent = isCaso
       ? "“Examen completo” toma 4 casos de todos los temas, como la prueba oficial."
-      : "“Examen completo” toma 200 preguntas de todos los temas, como la prueba oficial.";
+      : "“Examen completo” toma 200 preguntas con el reparto por bloques de la prueba oficial (A 28, B 24, C 24, D 24, E 36, F 28, G 24, H 12).";
 
     const startBtn = byId("startBtn");
     if (isCaso && !App.state.CASOS.length) {
@@ -178,6 +178,31 @@
 
   // opts sobrescribe lo leído del formulario:
   // { kind, source, mode ("themes"|"all"), n, topics (array | null = todos), examMode, timer }
+  // Elige `size` preguntas con el reparto por bloques de la prueba oficial y en su orden
+  // (A, B, …, H). En el examen completo, las dos últimas de A van al final, como en el real.
+  const sampleLikeExam = (pool, size) => {
+    const { examQuota, EXAM_BLOCKS, EXAM_TAIL } = App.scoring;
+    const total = Object.values(EXAM_BLOCKS).reduce((a, b) => a + b, 0);
+    const n = Math.min(size, pool.length);
+    const quota = examQuota(n, Math.random);
+    const blocks = [];
+    const spare = [];
+    Object.keys(EXAM_BLOCKS).forEach((b) => {
+      const qs = App.utils.shuffle(pool.filter((q) => q.code[1] === b));
+      blocks.push(qs.slice(0, quota[b]));
+      spare.push(...qs.slice(quota[b]));
+    });
+    const tail = [];
+    if (n === total) {
+      Object.keys(EXAM_BLOCKS).forEach((b, i) => {
+        if (EXAM_TAIL[b]) tail.push(...blocks[i].splice(-EXAM_TAIL[b]));
+      });
+    }
+    const set = blocks.flat().concat(tail);
+    // Si a algún bloque le faltaran preguntas, se completa con las de los demás.
+    return set.concat(App.utils.shuffle(spare).slice(0, n - set.length));
+  };
+
   const startTest = async (opts = {}) => {
     const cfg = Object.assign({
       kind: byId("bankKind")?.value || "test",
@@ -213,7 +238,12 @@
     const size = cfg.mode === "all"
       ? (cfg.kind === "caso" ? 4 : 200)
       : Math.max(1, Number.isFinite(cfg.n) ? cfg.n : 1);
-    App.state.currentSet = App.utils.sample(pool, size);
+    // Preguntas de todo el temario: reparto por bloques como en la prueba oficial.
+    const allTopics = cfg.mode === "all" || cfg.topics === null ||
+      cfg.topics.length >= new Set(bankFor(cfg.kind).map((q) => q.topic)).size;
+    App.state.currentSet = cfg.kind === "test" && cfg.source === "all" && allTopics
+      ? sampleLikeExam(pool, size)
+      : App.utils.sample(pool, size);
 
     // Estado del test
     App.state.kind = cfg.kind;
