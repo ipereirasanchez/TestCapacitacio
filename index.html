@@ -122,6 +122,19 @@
           <p id="fallosCount"></p>
         </div>
 
+        <!-- Card: Apuntes -->
+        <div class="dash-card" id="btnDashApuntes">
+          <div class="dash-icon" style="background: #f0fdf4; color: #15803d;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+          </div>
+          <h3>Apuntes</h3>
+          <p>Temario explicado y vídeos</p>
+        </div>
+
         <!-- Card: History -->
         <div class="dash-card" id="btnDashHistory">
           <div class="dash-icon" style="background: #f0f9ff; color: var(--info);">
@@ -229,6 +242,24 @@
       </div>
       <div id="historyTableContainer" style="overflow-x:auto;">
         <p class="muted">Aún no hay resultados registrados.</p>
+      </div>
+    </div>
+
+    <!-- Pantalla: Apuntes -->
+    <div class="card hidden" id="screen-apuntes" style="margin-top:14px;">
+      <div style="display:flex; gap:12px; align-items:center; margin-bottom:12px;">
+        <button class="icon-btn" id="apuntesBackBtn" style="padding:4px;" title="Volver">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <h2 id="apuntesTitle" style="margin:0;">Apuntes</h2>
+      </div>
+      <div id="apuntesList" class="apuntes-list"></div>
+      <div id="apuntesDoc" class="hidden">
+        <div id="apuntesBody" class="md"></div>
+        <button id="apuntesTopBtn" style="margin-top:16px;">Volver arriba</button>
       </div>
     </div>
 
@@ -366,12 +397,25 @@
     </div>
   </div>
 
+  <!-- Índice plegable del tema de apuntes. Va fuera de .card: su backdrop-filter
+       convertiría la tarjeta en el bloque contenedor de un elemento fixed. -->
+  <aside id="apuntesToc" class="apuntes-toc hidden" aria-label="Índice del tema">
+    <button id="apuntesTocToggle" class="apuntes-toc-toggle" aria-expanded="false" aria-controls="apuntesTocPanel"
+      title="Mostrar u ocultar el índice del tema">Índice</button>
+    <nav id="apuntesTocPanel" class="apuntes-toc-panel">
+      <div class="apuntes-toc-head">Índice del tema</div>
+      <div id="apuntesTocLinks"></div>
+    </nav>
+  </aside>
+
   <script src="js/app.state.js"></script>
   <script src="js/app.utils.js"></script>
   <script src="js/app.dom.js"></script>
   <script src="js/app.scoring.js"></script>
+  <script src="js/app.markdown.js"></script>
   <script src="js/app.render.js"></script>
   <script src="js/app.actions.js"></script>
+  <script src="js/app.apuntes.js"></script>
   <script src="js/app.events.js"></script>
   <script src="js/app.init.js"></script>
 </body>

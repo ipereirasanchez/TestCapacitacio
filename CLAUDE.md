@@ -49,8 +49,10 @@ app.utils.js   → App.utils    shuffle/sample, duration, localStorage wrapper (
 app.dom.js     → App.dom      byId, setHidden, show
 app.scoring.js → App.scoring  PURE: score(kind, answers), topicBreakdown(items, answers), itemKey, TIME_LIMIT_MS
                               (also module.exports for Node; keep it DOM-free)
+app.markdown.js→ App.markdown PURE: render(md) → {html, toc}; Markdown subset for the study notes (also Node-exported)
 app.render.js  → App.render   renderQuestion, renderTimer, renderSummary, renderHistoryTable, renderBankMeta, nav grid
 app.actions.js → App.actions  test lifecycle, setup/dashboard navigation, timer, persistence, fallos
+app.apuntes.js → App.apuntes  study-notes screen: topic list + Markdown reader (open, openDoc, back, bind)
 app.events.js  → App.events   bindEvents: one-time listeners for static buttons
 app.init.js    → registers sw.js, bindEvents, loads data/preguntas.json + data/meta.json, initDashboard
 ```
@@ -76,7 +78,7 @@ A test's `App.state.currentSet` holds either questions or cases; `App.state.kind
 
 ### Screens
 
-All screens are `<div>`s in `index.html` toggled with the `hidden` class (`screen-home`, `screen-setup`, `screen-history`, `screen-question`, `screen-summary`). Two toggling paths coexist: `App.dom.show(id)` hides only setup/question/summary, while `initDashboard`, `goToSetup`, `goToHistory` toggle screens individually with `setHidden`. A new screen must be handled in both. The generic rule is `.hidden:not(.bottom-nav) { display:none !important }`; the bottom nav hides by sliding instead.
+All screens are `<div>`s in `index.html` toggled with the `hidden` class (`screen-home`, `screen-setup`, `screen-history`, `screen-apuntes`, `screen-question`, `screen-summary`). Two toggling paths coexist: `App.dom.show(id)` hides only setup/question/summary, while `initDashboard`, `goToSetup`, `goToHistory` toggle screens individually with `setHidden`. A new screen must be handled in both. The generic rule is `.hidden:not(.bottom-nav) { display:none !important }`; the bottom nav hides by sliding instead.
 
 Setup form controls carry `autocomplete="off"` on purpose: Chromium restores select state across reloads otherwise, which desynchronises the form from the app's defaults.
 
@@ -103,6 +105,10 @@ Every way of starting a test goes through `App.actions.startTest(opts)`, which r
 - `session`: in-progress test `{currentSet, idx, answers, results, startTime, isExamMode, kind, source, timeLimitMs}`; saved on every answer/navigation, removed on finish; drives the "Reanudar" card. Old sessions without `kind` load as test / no timer.
 - `history`: last 50 finished tests `{date, duration, kind, total, correct, wrong, skipped, points, max, pct}`; old entries without `kind`/`points` render as "Test" with no points.
 - `fallos`: `{ "<kind>:<code>": {count, last} }`; a wrong answer increments, a correct one deletes the key. Feeds `source:"fallos"` and the dashboard counter.
+
+### Study notes (`docs/apuntes/`)
+
+One Markdown file per exam topic (E is split in `E1`/`E2`), plus `00-plan-de-estudio.md` and `videos.md`; `index.json` lists them in display order (`{file, title, tag}`). The "Apuntes" dashboard card fetches them at runtime and renders them with `App.markdown` (source text is HTML-escaped; links between notes are plain `file.md` hrefs intercepted by `App.apuntes`). While a note is open, `#apuntesToc` (a body-level `<aside>`, outside `.card` because the card's `backdrop-filter` would trap a `position: fixed` child) shows a collapsible right-side index of the note's `##` headings with scroll-spy; it starts open only at ≥1480 px, where it fits beside the text, and must be hidden whenever the reader is left (`showList`, `initDashboard`). The notes are distilled from the official bank: every figure must come from a correct answer in `data/*.json` or from a legal text checked at writing time, and cited codes (`1F01023`) must exist in the bank. Where the bank looks wrong or outdated the notes still follow the bank and say so. After re-importing a new bank, review the "Datos que se preguntan literal" tables. A new note needs an `index.json` entry and a `PRECACHE` entry in `sw.js`; `tests/markdown.test.js` renders every indexed file. Keep to the supported subset: headings, paragraphs, nested lists, pipe tables, blockquotes, rules, fenced code, bold/italic/code/links; no raw HTML.
 
 ### Offline
 
