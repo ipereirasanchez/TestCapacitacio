@@ -258,10 +258,6 @@
       </div>
       <div id="apuntesList" class="apuntes-list"></div>
       <div id="apuntesDoc" class="hidden">
-        <details id="apuntesToc" class="apuntes-toc">
-          <summary>Índice del tema</summary>
-          <div id="apuntesTocLinks"></div>
-        </details>
         <div id="apuntesBody" class="md"></div>
         <button id="apuntesTopBtn" style="margin-top:16px;">Volver arriba</button>
       </div>
@@ -400,6 +396,17 @@
       </div>
     </div>
   </div>
+
+  <!-- Índice plegable del tema de apuntes. Va fuera de .card: su backdrop-filter
+       convertiría la tarjeta en el bloque contenedor de un elemento fixed. -->
+  <aside id="apuntesToc" class="apuntes-toc hidden" aria-label="Índice del tema">
+    <button id="apuntesTocToggle" class="apuntes-toc-toggle" aria-expanded="false" aria-controls="apuntesTocPanel"
+      title="Mostrar u ocultar el índice del tema">Índice</button>
+    <nav id="apuntesTocPanel" class="apuntes-toc-panel">
+      <div class="apuntes-toc-head">Índice del tema</div>
+      <div id="apuntesTocLinks"></div>
+    </nav>
+  </aside>
 
   <script src="js/app.state.js"></script>
   <script src="js/app.utils.js"></script>
