@@ -35,7 +35,9 @@ Reglas dadas a los redactores: la respuesta del banco manda; solo datos presente
 
 - Tema H hecho como piloto (311 elementos): 4 agentes Haiku (unos 246.000 tokens) y 6 Sonnet (unos 402.000). Extrapolado al banco entero: unos 10-11 M.
 - Lección del piloto: varias pistas orientaban demasiado ("sí admite prórroga", "es la intermedia"). En las siguientes tandas, añadir al encargo que la pista no puede afirmar ni negar lo que se pregunta ni descartar opciones concretas. Cuatro pistas de H se corrigieron a mano en las salidas antes de unir.
-- Pendientes A, B, C, D, E, F, G: mismo procedimiento, un tema cada vez; es reanudable porque cada tema es un fichero.
+- Temas A a G hechos con dos workflows: 64 agentes Haiku (unos 4,1 M de tokens) para asignar apartados y 101 Sonnet (unos 7,5 M) para redactar. Los 5.134 elementos del banco tienen apartado, pista y explicación; la validación de `merge` no dio avisos.
+- Las dudas que anotaron los redactores (banco frente a apuntes, datos que los apuntes no cubren) están en `2026-12-15-pistas-dudas-redactores.md`.
+- Tras reimportar el banco o tocar encabezados de los apuntes: `node --test` dice qué tema regenerar.
 
 ## Fuera de alcance
 
