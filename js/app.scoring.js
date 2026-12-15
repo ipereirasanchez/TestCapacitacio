@@ -41,7 +41,27 @@
 
   const itemKey = (kind, code) => `${kind}:${code}`;
 
-  const scoring = { score, topicBreakdown, itemKey, TIME_LIMIT_MS };
+  // Preguntas por bloque en la prueba oficial de 200 (A: 1-26 más 199 y 200; B: 27-50; C: 51-74;
+  // D: 75-98; E: 99-134; F: 135-162; G: 163-186; H: 187-198). La letra es la del código (1A02044 → A).
+  const EXAM_BLOCKS = { A: 28, B: 24, C: 24, D: 24, E: 36, F: 28, G: 24, H: 12 };
+  const EXAM_TAIL = { A: 2 }; // preguntas del bloque que van al final del examen completo
+
+  // Reparto de n preguntas con las proporciones oficiales (método del resto mayor). Solo es
+  // exacto en múltiplos de 50; en el resto, los empates de resto se deciden con rng (por
+  // defecto, por orden de bloque) para que no gane siempre el mismo bloque.
+  const examQuota = (n, rng) => {
+    const total = Object.values(EXAM_BLOCKS).reduce((a, b) => a + b, 0);
+    const rows = Object.entries(EXAM_BLOCKS).map(([block, w], i) => {
+      const exact = (Math.max(0, n) * w) / total;
+      return { block, count: Math.floor(exact), rest: exact - Math.floor(exact), tie: rng ? rng() : -i };
+    });
+    let left = Math.max(0, n) - rows.reduce((a, r) => a + r.count, 0);
+    rows.slice().sort((a, b) => (Math.abs(b.rest - a.rest) > 1e-9 ? b.rest - a.rest : b.tie - a.tie))
+      .forEach((r) => { if (left > 0) { r.count += 1; left -= 1; } });
+    return Object.fromEntries(rows.map((r) => [r.block, r.count]));
+  };
+
+  const scoring = { score, topicBreakdown, itemKey, examQuota, EXAM_BLOCKS, EXAM_TAIL, TIME_LIMIT_MS };
 
   if (typeof module !== "undefined" && module.exports) module.exports = scoring;
   root.App = root.App || {};

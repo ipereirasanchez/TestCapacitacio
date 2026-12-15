@@ -59,6 +59,7 @@
     setHidden(byId("screen-history"), true);
     setHidden(byId("screen-apuntes"), true);
     setHidden(byId("apuntesToc"), true);
+    setHidden(byId("apuntesReturnBtn"), true);
     setHidden(byId("bottomNav"), true);
     setHidden(byId("prog-wrap"), true);
     setHidden(byId("homeLink"), true); // Home link hidden on home
@@ -86,7 +87,7 @@
     const hint = byId("modeHint");
     if (hint) hint.textContent = isCaso
       ? "“Examen completo” toma 4 casos de todos los temas, como la prueba oficial."
-      : "“Examen completo” toma 200 preguntas de todos los temas, como la prueba oficial.";
+      : "“Examen completo” toma 200 preguntas con el reparto por bloques de la prueba oficial (A 28, B 24, C 24, D 24, E 36, F 28, G 24, H 12).";
 
     const startBtn = byId("startBtn");
     if (isCaso && !App.state.CASOS.length) {
@@ -147,14 +148,31 @@
     App.render.renderHistoryTable();
   };
 
-  // Examen Rápido: 20 preguntas de todos los temas, sin cronómetro. La tarjeta abre
+  // Examen Rápido: 25 o 50 preguntas de todos los temas, sin cronómetro. La tarjeta abre
   // un selector de modo: estudio (corrección tras cada pregunta) o examen (al final).
-  const openQuickMode = () => byId("quickModeModal")?.classList.add("active");
+  // Tamaños del Examen Rápido. Solo con 50 el reparto por bloques sale exacto (ver examQuota).
+  const QUICK_MSG = {
+    25: "Con 25 la proporción entre bloques es aproximada: los bloques A, E, F y H varían en una pregunta de un test a otro.",
+    50: "Con 50 la proporción entre bloques es exacta, la misma que en el examen oficial: A 7, B 6, C 6, D 6, E 9, F 7, G 6 y H 3.",
+  };
+  const getQuickN = () => (App.utils.storage.get("quickN") === 25 ? 25 : 50);
+  const setQuickN = (n) => {
+    const value = n === 25 ? 25 : 50;
+    App.utils.storage.set("quickN", value);
+    document.querySelectorAll("[data-quick-n]").forEach((b) =>
+      b.setAttribute("aria-pressed", String(Number(b.dataset.quickN) === value)));
+    byId("quickCountMsg").textContent = QUICK_MSG[value];
+  };
+
+  const openQuickMode = () => {
+    setQuickN(getQuickN());
+    byId("quickModeModal")?.classList.add("active");
+  };
   const closeQuickMode = () => byId("quickModeModal")?.classList.remove("active");
 
   const startQuickExam = (examMode) => {
     closeQuickMode();
-    return startTest({ kind: "test", source: "all", mode: "themes", n: 20, topics: null, examMode: examMode === true, timer: false });
+    return startTest({ kind: "test", source: "all", mode: "themes", n: getQuickN(), topics: null, examMode: examMode === true, timer: false });
   };
 
   // Simulacro: la primera prueba oficial completa (200 preguntas, 2 h, corrección al final).
@@ -177,6 +195,31 @@
 
   // opts sobrescribe lo leído del formulario:
   // { kind, source, mode ("themes"|"all"), n, topics (array | null = todos), examMode, timer }
+  // Elige `size` preguntas con el reparto por bloques de la prueba oficial y en su orden
+  // (A, B, …, H). En el examen completo, las dos últimas de A van al final, como en el real.
+  const sampleLikeExam = (pool, size) => {
+    const { examQuota, EXAM_BLOCKS, EXAM_TAIL } = App.scoring;
+    const total = Object.values(EXAM_BLOCKS).reduce((a, b) => a + b, 0);
+    const n = Math.min(size, pool.length);
+    const quota = examQuota(n, Math.random);
+    const blocks = [];
+    const spare = [];
+    Object.keys(EXAM_BLOCKS).forEach((b) => {
+      const qs = App.utils.shuffle(pool.filter((q) => q.code[1] === b));
+      blocks.push(qs.slice(0, quota[b]));
+      spare.push(...qs.slice(quota[b]));
+    });
+    const tail = [];
+    if (n === total) {
+      Object.keys(EXAM_BLOCKS).forEach((b, i) => {
+        if (EXAM_TAIL[b]) tail.push(...blocks[i].splice(-EXAM_TAIL[b]));
+      });
+    }
+    const set = blocks.flat().concat(tail);
+    // Si a algún bloque le faltaran preguntas, se completa con las de los demás.
+    return set.concat(App.utils.shuffle(spare).slice(0, n - set.length));
+  };
+
   const startTest = async (opts = {}) => {
     const cfg = Object.assign({
       kind: byId("bankKind")?.value || "test",
@@ -212,7 +255,12 @@
     const size = cfg.mode === "all"
       ? (cfg.kind === "caso" ? 4 : 200)
       : Math.max(1, Number.isFinite(cfg.n) ? cfg.n : 1);
-    App.state.currentSet = App.utils.sample(pool, size);
+    // Preguntas de todo el temario: reparto por bloques como en la prueba oficial.
+    const allTopics = cfg.mode === "all" || cfg.topics === null ||
+      cfg.topics.length >= new Set(bankFor(cfg.kind).map((q) => q.topic)).size;
+    App.state.currentSet = cfg.kind === "test" && cfg.source === "all" && allTopics
+      ? sampleLikeExam(pool, size)
+      : App.utils.sample(pool, size);
 
     // Estado del test
     App.state.kind = cfg.kind;
@@ -507,6 +555,7 @@
     goToHistory,
     startQuickExam,
     openQuickMode,
+    setQuickN,
     closeQuickMode,
     startSimulacro,
     getFallosCodes

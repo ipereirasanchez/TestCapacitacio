@@ -42,7 +42,7 @@
       const box = byId("hintBox");
       const q = App.state.currentSet[App.state.idx];
       if (box && q) {
-        box.innerHTML = `<b>Pista:</b> ${q.norma || "No hay norma específica."}`;
+        box.innerHTML = App.render.hintHtml(q);
         App.dom.setHidden(box, false);
       }
     });
@@ -93,6 +93,9 @@
 
     const quickExamBtn = byId("quickExamBtn");
     if (quickExamBtn) quickExamBtn.addEventListener("click", () => App.actions.startQuickExam(true));
+
+    document.querySelectorAll("[data-quick-n]").forEach((b) =>
+      b.addEventListener("click", () => App.actions.setQuickN(Number(b.dataset.quickN))));
 
     const closeQuickModeBtn = byId("closeQuickModeBtn");
     if (closeQuickModeBtn) closeQuickModeBtn.addEventListener("click", App.actions.closeQuickMode);

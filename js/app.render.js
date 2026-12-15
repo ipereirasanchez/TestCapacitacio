@@ -15,10 +15,33 @@
       : `<b>${optData.key}:</b> ${items[0] || ""}`;
   };
 
-  // Justificación de la respuesta (norma + referencia doctrinal si la hay).
-  const justificationHtml = (q) => `
+  // Los textos de las pistas son generados: se escapan (el banco, en cambio, es de confianza).
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+  // Botón que abre el apartado de los apuntes; el clic lo recoge App.apuntes (delegado).
+  const apuntesLinkHtml = (p) => (p
+    ? `<button type="button" class="apuntes-link" data-apuntes-doc="${esc(p.file)}" data-apuntes-sec="${esc(p.id)}">
+         <span aria-hidden="true">📖</span><span><small>Ver en los apuntes</small>${esc(p.title)}</span></button>`
+    : "");
+
+  // Justificación de la respuesta (explicación + norma + referencia doctrinal + enlace a los apuntes).
+  const justificationHtml = (q) => {
+    const p = App.pistas.get(q);
+    return `
+       ${p && p.exp ? `<div class="pista-exp"><b>Explicación:</b> ${esc(p.exp)}</div>` : ""}
        <div><b>Justificación:</b> ${q.norma || "Sin explicación disponible."}</div>
-       ${q.referencia ? `<div class="muted" style="margin-top:6px;"><b>Referencia doctrinal:</b> ${q.referencia}</div>` : ""}`;
+       ${q.referencia ? `<div class="muted" style="margin-top:6px;"><b>Referencia doctrinal:</b> ${q.referencia}</div>` : ""}
+       ${apuntesLinkHtml(p)}`;
+  };
+
+  // Pista antes de responder: orienta sin decir la opción, cita la norma y enlaza a los apuntes.
+  const hintHtml = (q) => {
+    const p = App.pistas.get(q);
+    return `
+       <div><b>Pista:</b> ${p && p.pista ? esc(p.pista) : (q.norma || "No hay norma específica.")}</div>
+       ${p && p.pista && q.norma ? `<div class="muted" style="margin-top:6px;"><b>Norma:</b> ${q.norma}</div>` : ""}
+       ${apuntesLinkHtml(p)}`;
+  };
 
   /* ---------- Render Question (Single View) ---------- */
   const renderQuestion = () => {
@@ -421,6 +444,7 @@
     renderTimer,
     renderSummary,
     renderHistoryTable,
+    hintHtml,
     openNavGrid,
     closeNavGrid
   };

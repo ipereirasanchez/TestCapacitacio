@@ -106,7 +106,7 @@
             </svg>
           </div>
           <h3>Examen Rápido</h3>
-          <p>20 preguntas · estudio o examen</p>
+          <p>25 o 50 preguntas · estudio o examen</p>
         </div>
 
         <!-- Card: Repasar fallos (hidden until there are any) -->
@@ -206,7 +206,7 @@
       <div style="margin-top:12px;">
         <label for="topics">Temas (Ctrl/⌘ para multi-selección)</label>
         <select id="topics" autocomplete="off" multiple size="8"></select>
-        <p class="muted" id="modeHint" style="margin:8px 0 0 0;">“Examen completo” toma 200 preguntas de todos los temas, como la prueba oficial.</p>
+        <p class="muted" id="modeHint" style="margin:8px 0 0 0;">“Examen completo” toma 200 preguntas con el reparto por bloques de la prueba oficial (A 28, B 24, C 24, D 24, E 36, F 28, G 24, H 12).</p>
       </div>
 
       <div style="margin-top:12px; display:flex; flex-direction:column; gap:10px;">
@@ -380,11 +380,18 @@
   <div class="modal-overlay" id="quickModeModal">
     <div class="modal-content">
       <div class="modal-header">
-        <h3 style="margin:0">Examen Rápido · 20 preguntas</h3>
+        <h3 style="margin:0">Examen Rápido</h3>
         <button id="closeQuickModeBtn"
           style="background:none; border:none; padding:4px; font-size:1.5rem; cursor:pointer;">&times;</button>
       </div>
       <div class="modal-body mode-choices">
+        <div>
+          <div class="quick-count" role="group" aria-label="Número de preguntas">
+            <button type="button" data-quick-n="25" aria-pressed="false">25 preguntas</button>
+            <button type="button" data-quick-n="50" aria-pressed="true">50 preguntas</button>
+          </div>
+          <p class="muted quick-count-msg" id="quickCountMsg"></p>
+        </div>
         <button class="mode-choice" id="quickStudyBtn">
           <b>📖 Modo estudio</b>
           <span>Al comprobar cada pregunta ves si es correcta o incorrecta, con la respuesta marcada y su justificación.</span>
@@ -408,10 +415,15 @@
     </nav>
   </aside>
 
+  <!-- Vuelta a la pregunta o a la corrección cuando los apuntes se abren desde una pista.
+       Fuera de .card por el mismo motivo que el índice. -->
+  <button id="apuntesReturnBtn" class="apuntes-return hidden"></button>
+
   <script src="js/app.state.js"></script>
   <script src="js/app.utils.js"></script>
   <script src="js/app.dom.js"></script>
   <script src="js/app.scoring.js"></script>
+  <script src="js/app.pistas.js"></script>
   <script src="js/app.markdown.js"></script>
   <script src="js/app.render.js"></script>
   <script src="js/app.actions.js"></script>

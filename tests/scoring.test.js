@@ -62,3 +62,20 @@ test("itemKey namespaces by kind", () => {
 test("TIME_LIMIT_MS is two hours", () => {
   assert.equal(scoring.TIME_LIMIT_MS, 7200000);
 });
+
+test("examQuota reproduces the official split and stays proportional", () => {
+  const { examQuota, EXAM_BLOCKS } = scoring;
+  assert.deepEqual(examQuota(200), EXAM_BLOCKS);
+  assert.deepEqual(examQuota(50), { A: 7, B: 6, C: 6, D: 6, E: 9, F: 7, G: 6, H: 3 });
+  assert.deepEqual(examQuota(100), { A: 14, B: 12, C: 12, D: 12, E: 18, F: 14, G: 12, H: 6 });
+  // 20: A, F y E ganan por resto; el cuarto sobrante es un empate entre B, C, D y G.
+  assert.deepEqual(examQuota(20), { A: 3, B: 3, C: 2, D: 2, E: 4, F: 3, G: 2, H: 1 });
+  const seq = [0, 0, 0, 0.9, 0, 0, 0, 0];
+  let i = 0;
+  assert.deepEqual(examQuota(20, () => seq[i++]), { A: 3, B: 2, C: 2, D: 3, E: 4, F: 3, G: 2, H: 1 });
+  [0, 1, 7, 20, 33, 199].forEach((n) => {
+    const q = examQuota(n, Math.random);
+    assert.equal(Object.values(q).reduce((a, b) => a + b, 0), n);
+    Object.entries(q).forEach(([b, c]) => assert.ok(Math.abs(c - (n * EXAM_BLOCKS[b]) / 200) < 1, `${n} ${b}`));
+  });
+});
