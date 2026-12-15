@@ -13,6 +13,9 @@
     // 1) Conectar eventos
     App.events.bindEvents();
 
+    // 1b) Pistas ampliadas: opcionales, en segundo plano
+    App.pistas.load();
+
     // 2) Cargar banco de preguntas y metadatos (los casos se cargan al usarlos)
     try {
       const load = async (file, required) => {

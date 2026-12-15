@@ -53,8 +53,14 @@
     requestAnimationFrame(updateSpy);
   };
 
+  // Cuando los apuntes se abren desde una pista: qué había en pantalla, para volver tal cual.
+  const ORIGINS = { "screen-question": "Volver a la pregunta", "screen-summary": "Volver a la corrección" };
+  const CHROME = ["screen-question", "screen-summary", "bottomNav", "prog-wrap", "homeLink", "exitLink"];
+  let returnTo = null;
+
   const showList = () => {
     byId("apuntesTitle").textContent = "Apuntes";
+    setHidden(byId("apuntesReturnBtn"), true);
     setHidden(byId("apuntesDoc"), true);
     setHidden(byId("apuntesToc"), true);
     setHidden(byId("apuntesList"), false);
@@ -78,21 +84,71 @@
     });
   };
 
-  const open = async () => {
-    setHidden(byId("screen-home"), true);
-    setHidden(byId("screen-apuntes"), false);
-    setHidden(byId("homeLink"), false);
-    showList();
-    if (index) return;
+  const loadIndex = async () => {
+    if (index) return true;
     const list = byId("apuntesList");
     list.innerHTML = '<p class="muted">Cargando…</p>';
     try {
       index = JSON.parse(await getText("index.json"));
       renderList();
+      return true;
     } catch (e) {
       console.error(e);
       list.innerHTML = '<p class="muted">No se han podido cargar los apuntes.</p>';
+      return false;
     }
+  };
+
+  const open = async () => {
+    returnTo = null;
+    setHidden(byId("screen-home"), true);
+    setHidden(byId("screen-apuntes"), false);
+    setHidden(byId("homeLink"), false);
+    showList();
+    await loadIndex();
+  };
+
+  // Abre un apartado concreto desde la pista o la corrección de una pregunta. El test
+  // sigue en marcha debajo: se oculta lo que había y se repone al volver.
+  const openAt = async (file, id) => {
+    const origin = Object.keys(ORIGINS).find((s) => !byId(s).classList.contains("hidden"));
+    if (!origin) return;
+    returnTo = {
+      origin,
+      y: window.scrollY,
+      hidden: CHROME.map((s) => [s, byId(s).classList.contains("hidden")]),
+    };
+    CHROME.forEach((s) => setHidden(byId(s), true));
+    setHidden(byId("screen-apuntes"), false);
+    showList();
+    if (!(await loadIndex())) { showReturn(); return; }
+    await openDoc(file);
+    if (!returnTo) return; // se salió mientras cargaba
+    showReturn();
+    const target = document.getElementById(id);
+    if (!byId("apuntesBody").contains(target)) return;
+    target.scrollIntoView({ block: "start" });
+    target.classList.add("apuntes-target");
+    setTimeout(() => target.classList.remove("apuntes-target"), 3000);
+    updateSpy();
+  };
+
+  const showReturn = () => {
+    const b = byId("apuntesReturnBtn");
+    b.textContent = `← ${ORIGINS[returnTo.origin]}`;
+    setHidden(b, false);
+  };
+
+  const goBack = () => {
+    const r = returnTo;
+    returnTo = null;
+    setHidden(byId("apuntesToc"), true);
+    setHidden(byId("apuntesReturnBtn"), true);
+    // Si entretanto el test cambió de pantalla (p. ej. se agotó el tiempo), no hay nada que reponer.
+    if (!r || byId("screen-apuntes").classList.contains("hidden")) return;
+    setHidden(byId("screen-apuntes"), true);
+    r.hidden.forEach(([s, h]) => setHidden(byId(s), h));
+    window.scrollTo(0, r.y);
   };
 
   const openDoc = async (file) => {
@@ -146,7 +202,8 @@
 
   // Atrás: del tema a la lista; de la lista al inicio.
   const back = () => {
-    if (!byId("apuntesDoc").classList.contains("hidden")) showList();
+    if (returnTo) goBack();
+    else if (!byId("apuntesDoc").classList.contains("hidden")) showList();
     else App.actions.initDashboard();
   };
 
@@ -157,8 +214,14 @@
     byId("apuntesDoc")?.addEventListener("click", onLinkClick);
     byId("apuntesTocLinks")?.addEventListener("click", onLinkClick);
     byId("apuntesTocToggle")?.addEventListener("click", () => setTocOpen(!byId("apuntesToc").classList.contains("open")));
+    byId("apuntesReturnBtn")?.addEventListener("click", () => goBack());
+    // Botones "Ver en los apuntes" de pistas y correcciones (se regeneran en cada render).
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-apuntes-doc]");
+      if (b) openAt(b.dataset.apuntesDoc, b.dataset.apuntesSec);
+    });
     window.addEventListener("scroll", queueSpy, { passive: true });
   };
 
-  App.apuntes = { open, openDoc, back, bind };
+  App.apuntes = { open, openAt, openDoc, back, bind };
 })();

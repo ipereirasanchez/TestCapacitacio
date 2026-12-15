@@ -15,6 +15,8 @@
       const el = byId(s);
       if (el) el.classList.add("hidden");
     });
+    // Si se estaba leyendo un apartado de los apuntes abierto desde una pista, sus piezas fijas se van con él.
+    ["apuntesToc", "apuntesReturnBtn"].forEach((s) => setHidden(byId(s), true));
     const target = byId(screenId);
     if (target) {
       target.classList.remove("hidden");

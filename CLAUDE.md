@@ -49,6 +49,7 @@ app.utils.js   → App.utils    shuffle/sample, duration, localStorage wrapper (
 app.dom.js     → App.dom      byId, setHidden, show
 app.scoring.js → App.scoring  PURE: score(kind, answers), topicBreakdown(items, answers), itemKey, TIME_LIMIT_MS
                               (also module.exports for Node; keep it DOM-free)
+app.pistas.js  → App.pistas   load() (background, optional), get(q) → {file, id, title, pista, exp} | null from data/pistas/
 app.markdown.js→ App.markdown PURE: render(md) → {html, toc}; Markdown subset for the study notes (also Node-exported)
 app.render.js  → App.render   renderQuestion, renderTimer, renderSummary, renderHistoryTable, renderBankMeta, nav grid
 app.actions.js → App.actions  test lifecycle, setup/dashboard navigation, timer, persistence, fallos
@@ -109,6 +110,10 @@ Every way of starting a test goes through `App.actions.startTest(opts)`, which r
 ### Study notes (`docs/apuntes/`)
 
 One Markdown file per exam topic (E is split in `E1`/`E2`), plus `00-plan-de-estudio.md` and `videos.md`; `index.json` lists them in display order (`{file, title, tag}`). The "Apuntes" dashboard card fetches them at runtime and renders them with `App.markdown` (source text is HTML-escaped; links between notes are plain `file.md` hrefs intercepted by `App.apuntes`). While a note is open, `#apuntesToc` (a body-level `<aside>`, outside `.card` because the card's `backdrop-filter` would trap a `position: fixed` child) shows a collapsible right-side index of the note's `##` headings with scroll-spy; it starts open only at ≥1480 px, where it fits beside the text, and must be hidden whenever the reader is left (`showList`, `initDashboard`). The notes are distilled from the official bank: every figure must come from a correct answer in `data/*.json` or from a legal text checked at writing time, and cited codes (`1F01023`) must exist in the bank. Where the bank looks wrong or outdated the notes still follow the bank and say so. After re-importing a new bank, review the "Datos que se preguntan literal" tables. A new note needs an `index.json` entry and a `PRECACHE` entry in `sw.js`; `tests/markdown.test.js` renders every indexed file. Keep to the supported subset: headings, paragraphs, nested lists, pipe tables, blockquotes, rules, fenced code, bold/italic/code/links; no raw HTML.
+
+### Extended hints (`data/pistas/`)
+
+`data/pistas/<letter>.json` (one per exam topic, listed in `data/pistas/index.json`) gives each item, keyed by `itemKey`, the notes section that explains it (`s` → `secciones[]` with `{f, id, t}`), a hint `p` that must not reveal the answer and an explanation `e`. They are generated, not hand-written: `scripts/pistas.js prepare|prepare2|merge <letter> <workdir>` builds batches for subagents (Haiku assigns sections, Sonnet writes the texts) and validates and merges their output; see `docs/superpowers/specs/2026-12-15-pistas-ampliadas-design.md`. The files are optional: a topic without one keeps `norma` as its only hint. Generated text is escaped before `innerHTML` (unlike the bank). `hintHtml` and `justificationHtml` in `app.render.js` emit a `[data-apuntes-doc][data-apuntes-sec]` button; a delegated listener in `App.apuntes` calls `openAt(file, id)`, which hides whatever was on screen (question or summary, bottom nav, header icons), shows the note at that heading and restores everything from `#apuntesReturnBtn` or the back arrow. `App.dom.show` and `initDashboard` hide that button. Section ids come from `App.markdown` heading slugs, so renaming a note heading or re-importing the bank can orphan entries: `tests/pistas.test.js` fails when that happens; regenerate the affected topic.
 
 ### Offline
 

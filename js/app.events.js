@@ -42,7 +42,7 @@
       const box = byId("hintBox");
       const q = App.state.currentSet[App.state.idx];
       if (box && q) {
-        box.innerHTML = `<b>Pista:</b> ${q.norma || "No hay norma específica."}`;
+        box.innerHTML = App.render.hintHtml(q);
         App.dom.setHidden(box, false);
       }
     });
