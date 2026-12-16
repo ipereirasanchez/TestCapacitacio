@@ -176,8 +176,23 @@
   };
 
   // Simulacro: la primera prueba oficial completa (200 preguntas, 2 h, corrección al final).
-  const startSimulacro = () =>
-    startTest({ kind: "test", source: "all", mode: "all", examMode: true, timer: true });
+  // La tarjeta abre un selector de tiempo: el oficial o con 40 minutos extra.
+  const openSimulacro = () => byId("simulacroModal")?.classList.add("active");
+  const closeSimulacro = () => byId("simulacroModal")?.classList.remove("active");
+  const startSimulacro = (extraTime) => {
+    closeSimulacro();
+    return startTest({ kind: "test", source: "all", mode: "all", examMode: true, timer: true, extraTime: extraTime === true });
+  };
+
+  // "Tiempo extra" del formulario solo tiene sentido con el cronómetro activado.
+  const syncTimerExtra = () => {
+    const extra = byId("timerExtra");
+    if (!extra) return;
+    const on = !!byId("timerMode")?.checked;
+    extra.disabled = !on;
+    if (!on) extra.checked = false;
+    byId("timerExtraLabel")?.classList.toggle("disabled", !on);
+  };
 
   // Códigos guardados como fallados para un tipo ("test" | "caso").
   const getFallosCodes = (kind) => {
@@ -194,7 +209,7 @@
   };
 
   // opts sobrescribe lo leído del formulario:
-  // { kind, source, mode ("themes"|"all"), n, topics (array | null = todos), examMode, timer }
+  // { kind, source, mode ("themes"|"all"), n, topics (array | null = todos), examMode, timer, extraTime }
   // Elige `size` preguntas con el reparto por bloques de la prueba oficial y en su orden
   // (A, B, …, H). En el examen completo, las dos últimas de A van al final, como en el real.
   const sampleLikeExam = (pool, size) => {
@@ -229,6 +244,7 @@
       topics: getSelectedTopics(),
       examMode: !!byId("examMode")?.checked,
       timer: !!byId("timerMode")?.checked,
+      extraTime: !!byId("timerExtra")?.checked,
     }, opts);
 
     if (cfg.kind === "caso") {
@@ -265,7 +281,7 @@
     // Estado del test
     App.state.kind = cfg.kind;
     App.state.source = cfg.source;
-    App.state.timeLimitMs = cfg.timer ? App.scoring.TIME_LIMIT_MS : null;
+    App.state.timeLimitMs = cfg.timer ? App.scoring.timeLimit(cfg.extraTime === true) : null;
     App.state.idx = 0;
     App.state.userSelected = null;
 
@@ -558,6 +574,9 @@
     setQuickN,
     closeQuickMode,
     startSimulacro,
+    openSimulacro,
+    closeSimulacro,
+    syncTimerExtra,
     getFallosCodes
   };
 })();
