@@ -63,6 +63,14 @@ test("TIME_LIMIT_MS is two hours", () => {
   assert.equal(scoring.TIME_LIMIT_MS, 7200000);
 });
 
+test("timeLimit adds 40 minutes only when extra time is asked for", () => {
+  assert.equal(scoring.EXTRA_TIME_MS, 2400000);
+  assert.equal(scoring.timeLimit(false), 7200000);
+  assert.equal(scoring.timeLimit(), 7200000);
+  assert.equal(scoring.timeLimit(true), 9600000);
+  assert.equal(scoring.timeLimit({}), 7200000); // un evento del DOM no cuenta como "sí"
+});
+
 test("examQuota reproduces the official split and stays proportional", () => {
   const { examQuota, EXAM_BLOCKS } = scoring;
   assert.deepEqual(examQuota(200), EXAM_BLOCKS);

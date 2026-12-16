@@ -93,7 +93,7 @@
             </svg>
           </div>
           <h3>Simulacro</h3>
-          <p>200 preguntas · 2 horas</p>
+          <p>200 preguntas · 2 h o 2 h 40 min</p>
         </div>
 
         <!-- Card: Quick Exam (20 Random) -->
@@ -217,6 +217,10 @@
         <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 500;">
           <input type="checkbox" id="timerMode" autocomplete="off" style="width: auto; margin: 0;">
           <span><b>Cronómetro oficial</b> (2 horas; al acabar el tiempo se corrige)</span>
+        </label>
+        <label id="timerExtraLabel" class="timer-extra disabled" style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 500;">
+          <input type="checkbox" id="timerExtra" autocomplete="off" disabled style="width: auto; margin: 0;">
+          <span><b>Tiempo extra</b> (+40 minutos: 2 h 40 min en total)</span>
         </label>
       </div>
 
@@ -372,6 +376,28 @@
       </div>
       <div style="padding:16px; border-top:1px solid var(--border);">
         <button class="success" id="finishGridBtn" style="width:100%">Finalizar Test</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: tiempo del Simulacro -->
+  <div class="modal-overlay" id="simulacroModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 style="margin:0">Simulacro</h3>
+        <button id="closeSimulacroBtn"
+          style="background:none; border:none; padding:4px; font-size:1.5rem; cursor:pointer;">&times;</button>
+      </div>
+      <div class="modal-body mode-choices">
+        <p class="muted" style="margin:0">200 preguntas con el reparto oficial por bloques y corrección al final. Al agotarse el tiempo se corrige.</p>
+        <button class="mode-choice" id="simulacroOficialBtn">
+          <b>⏱ Tiempo oficial · 2 horas</b>
+          <span>La duración de la prueba real.</span>
+        </button>
+        <button class="mode-choice" id="simulacroExtraBtn">
+          <b>⏱ Con tiempo extra · 2 h 40 min</b>
+          <span>Las 2 horas oficiales más 40 minutos adicionales.</span>
+        </button>
       </div>
     </div>
   </div>

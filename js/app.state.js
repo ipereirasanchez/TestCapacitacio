@@ -10,7 +10,7 @@
     // Conjunto activo
     kind: "test",        // "test" | "caso"
     source: "all",       // "all" | "fallos"
-    timeLimitMs: null,   // null | App.scoring.TIME_LIMIT_MS
+    timeLimitMs: null,   // null | App.scoring.timeLimit(extra): 2 h o 2 h 40 min
     currentSet: [],
     idx: 0,
 

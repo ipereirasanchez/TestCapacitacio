@@ -7,6 +7,9 @@
 (function (root) {
   const VALUE = { test: 1, caso: 50 };
   const TIME_LIMIT_MS = 2 * 60 * 60 * 1000;
+  // Tiempo extra opcional del cronómetro (adaptación de tiempo): 40 minutos más.
+  const EXTRA_TIME_MS = 40 * 60 * 1000;
+  const timeLimit = (extra) => TIME_LIMIT_MS + (extra === true ? EXTRA_TIME_MS : 0);
 
   const round1 = (n) => Math.round(n * 10) / 10;
 
@@ -61,7 +64,7 @@
     return Object.fromEntries(rows.map((r) => [r.block, r.count]));
   };
 
-  const scoring = { score, topicBreakdown, itemKey, examQuota, EXAM_BLOCKS, EXAM_TAIL, TIME_LIMIT_MS };
+  const scoring = { score, topicBreakdown, itemKey, examQuota, EXAM_BLOCKS, EXAM_TAIL, TIME_LIMIT_MS, EXTRA_TIME_MS, timeLimit };
 
   if (typeof module !== "undefined" && module.exports) module.exports = scoring;
   root.App = root.App || {};

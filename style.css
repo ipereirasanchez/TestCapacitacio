@@ -1090,3 +1090,7 @@ table.stats th.num {
     font-size: 0.88rem;
     line-height: 1.4;
 }
+
+/* Casilla "Tiempo extra": atenuada mientras el cronómetro esté desactivado */
+.timer-extra { margin-left: 24px; }
+.timer-extra.disabled { opacity: .5; cursor: not-allowed !important; }

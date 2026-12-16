@@ -76,7 +76,28 @@
     if (btnDashCasos) btnDashCasos.addEventListener("click", () => App.actions.goToSetup({ kind: "caso", source: "all", n: 4 }));
 
     const btnDashSimulacro = byId("btnDashSimulacro");
-    if (btnDashSimulacro) btnDashSimulacro.addEventListener("click", App.actions.startSimulacro);
+    if (btnDashSimulacro) btnDashSimulacro.addEventListener("click", App.actions.openSimulacro);
+
+    // Selector de tiempo del Simulacro
+    const simulacroOficialBtn = byId("simulacroOficialBtn");
+    if (simulacroOficialBtn) simulacroOficialBtn.addEventListener("click", () => App.actions.startSimulacro(false));
+
+    const simulacroExtraBtn = byId("simulacroExtraBtn");
+    if (simulacroExtraBtn) simulacroExtraBtn.addEventListener("click", () => App.actions.startSimulacro(true));
+
+    const closeSimulacroBtn = byId("closeSimulacroBtn");
+    if (closeSimulacroBtn) closeSimulacroBtn.addEventListener("click", App.actions.closeSimulacro);
+
+    const simulacroModal = byId("simulacroModal");
+    if (simulacroModal) simulacroModal.addEventListener("click", (e) => {
+      if (e.target === simulacroModal) App.actions.closeSimulacro();
+    });
+
+    const timerMode = byId("timerMode");
+    if (timerMode) {
+      timerMode.addEventListener("change", App.actions.syncTimerExtra);
+      App.actions.syncTimerExtra();
+    }
 
     const btnDashFallos = byId("btnDashFallos");
     if (btnDashFallos) btnDashFallos.addEventListener("click", () => App.actions.goToSetup({ source: "fallos" }));
